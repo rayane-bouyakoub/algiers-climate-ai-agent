@@ -1,0 +1,7 @@
+.env
+*.joblib
+exports/
+__pycache__/
+.DS_Store
+report_content_*.json
+*.pdf
